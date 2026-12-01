@@ -69,9 +69,9 @@ export default function Home() {
           </p>
 
           <h1 className="text-6xl sm:text-7xl md:text-7xl font-black tracking-tighter leading-[0.92] text-brand-black mb-8">
-            {headline}
+            <span className="animate-hero-line-1 inline-block">{headline}</span>
             <br />
-            <span className="text-brand-muted">{subline}</span>
+            <span className="animate-hero-line-2 inline-block text-brand-muted">{subline}</span>
           </h1>
 
           <p className="max-w-xl text-base md:text-lg text-brand-sub leading-relaxed mb-12">
@@ -91,27 +91,6 @@ export default function Home() {
             >
               {site.cta.secondary.label}
             </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Value Pillars ── */}
-      <section className="border-t border-brand-border px-6 py-24 md:py-32">
-        <div className="max-w-6xl mx-auto">
-          <p className="text-xs uppercase tracking-[0.25em] text-brand-muted mb-16">
-            Focus Areas
-          </p>
-
-          <div className="grid md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-brand-border">
-            {pillars.map((pillar) => (
-              <div key={pillar.index} className="py-8 md:py-0 md:px-10 first:md:pl-0 last:md:pr-0">
-                <span className="text-xs text-brand-blue font-mono font-semibold">{pillar.index}</span>
-                <h3 className="mt-4 mb-4 text-lg font-semibold leading-snug text-brand-black">
-                  {pillar.title}
-                </h3>
-                <p className="text-sm text-brand-sub leading-relaxed">{pillar.description}</p>
-              </div>
-            ))}
           </div>
         </div>
       </section>
@@ -249,6 +228,27 @@ export default function Home() {
               </div>
             </div>
 
+          </div>
+        </div>
+      </section>
+
+      {/* ── Value Pillars ── */}
+      <section className="border-t border-brand-border px-6 py-24 md:py-32">
+        <div className="max-w-6xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.25em] text-brand-muted mb-16">
+            Focus Areas
+          </p>
+
+          <div className="grid md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-brand-border">
+            {pillars.map((pillar) => (
+              <div key={pillar.index} className="py-8 md:py-0 md:px-10 first:md:pl-0 last:md:pr-0">
+                <span className="text-xs text-brand-blue font-mono font-semibold">{pillar.index}</span>
+                <h3 className="mt-4 mb-4 text-lg font-semibold leading-snug text-brand-black">
+                  {pillar.title}
+                </h3>
+                <p className="text-sm text-brand-sub leading-relaxed">{pillar.description}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

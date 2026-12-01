@@ -664,6 +664,76 @@ export default function NOVARetailExpansionPage() {
           </div>
         </section>
 
+        {/* ── 6. Tech Deliverables ── */}
+        <section className="border-t border-brand-border pt-16">
+          <p className="text-xs uppercase tracking-[0.25em] text-brand-muted mb-6">06 — Tech Deliverables</p>
+          <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-brand-black mb-4">
+            Client Check-In &amp; Rewards System
+          </h2>
+          <p className="text-brand-sub leading-relaxed max-w-2xl mb-10">
+            A lightweight browser-based kiosk built for in-store use. Customers enter their name and
+            phone number to check in, track visits, earn milestone discounts, refer friends, and
+            redeem rewards — no app install required.
+          </p>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
+            {[
+              {
+                title: 'Customer Check-In',
+                desc: 'Customers check in via name and phone number directly from a browser-based kiosk — no app, no account creation.',
+                accent: 'text-brand-blue',
+                index: '01',
+              },
+              {
+                title: 'Visit Tracking & Milestone Rewards',
+                desc: 'Every 6th visit automatically earns a reward discount. Visit history is tracked per phone number and surfaced at check-in.',
+                accent: 'text-brand-blue',
+                index: '02',
+              },
+              {
+                title: 'Referral Rewards',
+                desc: 'Existing customers earn a discount when a new customer uses their phone number at sign-up — driving word-of-mouth at the point of transaction.',
+                accent: 'text-brand-orange',
+                index: '03',
+              },
+              {
+                title: 'Off-Peak Promotions',
+                desc: 'Automatic 20% discount shown on Sundays, Mondays, Tuesdays, or between 1–3 PM (ET) — incentivizing traffic during slow windows.',
+                accent: 'text-brand-orange',
+                index: '04',
+              },
+              {
+                title: 'Staff Discount Redemption',
+                desc: 'Staff can redeem an available discount directly from the check-in confirmation modal — no separate POS step required.',
+                accent: 'text-brand-blue',
+                index: '05',
+              },
+            ].map((item) => (
+              <div key={item.index} className="bg-brand-near-black border border-brand-border p-6">
+                <div className="flex items-center gap-3 mb-3">
+                  <span className="text-xs font-mono text-brand-blue font-semibold">{item.index}</span>
+                  <h3 className={`text-sm font-semibold ${item.accent}`}>{item.title}</h3>
+                </div>
+                <p className="text-sm text-brand-sub leading-relaxed">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="bg-brand-near-black border border-brand-border p-6 md:p-8 flex flex-col sm:flex-row sm:items-center gap-6">
+            <div className="shrink-0 w-10 h-10 border border-brand-blue flex items-center justify-center">
+              <span className="text-xs font-mono text-brand-blue font-semibold">↗</span>
+            </div>
+            <div>
+              <p className="text-xs uppercase tracking-widest text-brand-muted mb-1">Deployment</p>
+              <p className="text-sm font-semibold text-brand-black mb-1">Browser-Based Kiosk — Zero Install</p>
+              <p className="text-sm text-brand-sub leading-relaxed">
+                Runs entirely in the browser. Designed for a tablet or dedicated in-store screen.
+                No native app, no backend account management, no friction for walk-in customers.
+              </p>
+            </div>
+          </div>
+        </section>
+
       </div>{/* /main content */}
 
       {/* ── CTA Banner ── */}
